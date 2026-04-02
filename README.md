@@ -8,7 +8,7 @@ Users provide:
 - headers (JSON textarea)
 - body text
 
-The app returns:
+The test app returns:
 - status code
 - latency
 - response headers
